@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+/* LOGIN CONTAINER */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+
+  background-image: url("https://cdn.pixabay.com/photo/2016/11/18/15/07/food-1834645_1280.jpg");
+  background-size: cover;
+  background-position: center;
+
+  position: relative;
+}
+
+/* DARK OVERLAY */
+.auth-container::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  top: 0;
+  left: 0;
+}
+
+/* LOGIN BOX */
+.auth-box {
+  position: relative;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 25px;
+  border-radius: 10px;
+  width: 300px;
+  text-align: center;
+}
+
+/* INPUT */
+.auth-box input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+/* BUTTON */
+.auth-box button {
+  width: 100%;
+  padding: 10px;
+  background: orange;
+  border: none;
+  cursor: pointer;
+}
+
+/* NAVBAR */
+.navbar {
+  background: black;
+  color: white;
+  padding: 10px;
+}
+
+/* HOME */
+.home {
+  text-align: center;
+  background: #eef2f3;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* GRID */
+.grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  width: 200px;
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+/* CART */
+.cart {
+  margin: 20px auto;
+  width: 60%;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* BUTTON */
+button {
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.order-btn {
+  background: green;
+  color: white;
+  margin-top: 10px;
+}

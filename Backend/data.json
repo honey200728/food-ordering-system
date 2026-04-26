@@ -1,0 +1,65 @@
+{
+  "users": [
+    {
+      "username": "Honey",
+      "password": "1234"
+    }
+  ],
+  "categories": [
+    {
+      "name": "Pizza",
+      "image": "https://images.unsplash.com/photo-1601924928580-08c7d8d0f6d2",
+      "items": [
+        {
+          "id": 1,
+          "name": "Margherita Pizza",
+          "price": 200,
+          "image": "https://images.unsplash.com/photo-1604382355076-af4b0eb60143"
+        },
+        {
+          "id": 2,
+          "name": "Cheese Pizza",
+          "price": 220,
+          "image": "https://images.unsplash.com/photo-1594007654729-407eedc4be65"
+        }
+      ]
+    },
+    {
+      "name": "Biryani",
+      "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398",
+      "items": [
+        {
+          "id": 3,
+          "name": "Chicken Biryani",
+          "price": 250,
+          "image": "https://images.unsplash.com/photo-1633945274309-2b8c7d2a9c1f"
+        },
+        {
+          "id": 4,
+          "name": "Veg Biryani",
+          "price": 200,
+          "image": "https://images.unsplash.com/photo-1628294896516-5e7fddad8d3f"
+        }
+      ]
+    },
+    {
+      "name": "Desserts",
+      "image": "https://images.unsplash.com/photo-1551024601-bec78aea704b",
+      "items": [
+        {
+          "id": 5,
+          "name": "Chocolate Cake",
+          "price": 120,
+          "image": "https://images.unsplash.com/photo-1605475128458-8a0c10d1a0b6"
+        },
+        {
+          "id": 6,
+          "name": "Ice Cream",
+          "price": 90,
+          "image": "https://images.unsplash.com/photo-1505253216365-8c1e6d6c3a9a"
+        }
+      ]
+    }
+  ],
+  "orders": []
+}
